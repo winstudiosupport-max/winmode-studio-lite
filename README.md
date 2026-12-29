@@ -5,7 +5,7 @@ Zero unsigned `.exe` · Zero telemetry · Zero OEM bloatware · 7 built-in langu
 
 **Official Website & Demo:** https://winstudio-hub.pages.dev
 
-![WinMode Studio Screenshot](winmode-lite.png)
+![WinMode Studio Demo](winmode-demo.gif)
 
 ## Features (Free in Lite)
 - **1-Click Office ↔ Gaming Switch:** Windows Power Overlay, display refresh rate (`60 Hz` / max Hz), optional CPU Turbo cap (`99%`), and NVIDIA DRS profile switching when present.
