@@ -3,6 +3,8 @@
 **Lightweight, 100% source-visible Windows 10/11 Office/Gaming mode & refresh-rate switcher.**  
 Zero unsigned `.exe` · Zero telemetry · Zero OEM bloatware · 7 built-in languages.
 
+**Official Website & Demo:** https://winstudio-hub.pages.dev
+
 ![WinMode Studio Screenshot](winmode-lite.png)
 
 ## Features (Free in Lite)
@@ -15,9 +17,11 @@ Zero unsigned `.exe` · Zero telemetry · Zero OEM bloatware · 7 built-in langu
 ## Optional Pro Upgrade ($9 Early Bird / 99.000₫)
 Unlock **Auto Game Detection + Watched Games Editor**, **AutoThermalGuard (≥ 85°C auto-cooling)**, and **Live GPU Processes Monitor** — or grab the **Complete 2-App Suite (WinCare + WinMode Pro, $19)**.
 
-*Gumroad Pro & Complete 2-App Suite links coming shortly — support: `winstudio.support@gmail.com`.*
+- **[Get WinMode Studio Pro ($9 Early Bird)](https://winstudio4.gumroad.com/l/winmode-studio-pro)**
+- **[Get Complete 2-App Suite — WinCare Pro + WinMode Pro ($19 Early Bird)](https://winstudio4.gumroad.com/l/windows-studio-suite)**
+- Support: `winstudio.support@gmail.com`
 
-- **SHA-256 (`WinModeStudio-Lite-v1.0.zip`):** `cc8d7e75dee5cbf0b5276ead0f26214b26b3228715f755fc0e9e805c0d0d1915`
+- **SHA-256 (`WinModeStudio-Lite-v1.0.zip`):** `c49da7e1b93efcb48c1c21b5a1da0aa32f7a6b9f3d515d35d198a54825ea193a`
 
 ## Quick Start
 1. Extract `WinModeStudio-Lite-v1.0.zip` and double-click **`Start-WinMode.cmd`**.
